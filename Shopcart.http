@@ -1,0 +1,6 @@
+@Shopcart_HostAddress = http://localhost:5084
+
+GET {{Shopcart_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
